@@ -14,6 +14,7 @@ The goal is to containerize a simple ML model API and deploy it into a local Kub
 
 This project covers:
 
+* Build Random Forest model 
 * Loading a trained ML model
 * Creating a REST API using FastAPI
 * Containerizing the application using Docker
@@ -56,8 +57,6 @@ ML Model (model.pkl)
 ```
 Beginner-Ml-Model-Deployment-Docker-Kind/
 │
-├── data/
-│   ├── diabetes.csv
 ├── Train_model.py
 ├── diabetes_app.py
 ├── diabetes_model.pkl
@@ -65,7 +64,6 @@ Beginner-Ml-Model-Deployment-Docker-Kind/
 ├── Dockerfile
 ├── k8s/
 │   ├── deployment.yaml
-│   └── service.yaml
 └── README.md
 ```
 
